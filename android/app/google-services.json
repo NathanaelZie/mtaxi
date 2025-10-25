@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "712864120444",
+    "firebase_url": "https://barroo-9d309-default-rtdb.europe-west1.firebasedatabase.app",
+    "project_id": "barroo-9d309",
+    "storage_bucket": "barroo-9d309.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:712864120444:android:a37603168a2e3edb4dd3f9",
+        "android_client_info": {
+          "package_name": "com.example.baroo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA0j5G567gDOHBYdQ20XQx3xXsy3vSwsL8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:712864120444:android:c77d390205da97f64dd3f9",
+        "android_client_info": {
+          "package_name": "com.example.myapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA0j5G567gDOHBYdQ20XQx3xXsy3vSwsL8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
